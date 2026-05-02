@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Reset Retreats offers premium workcation retreat programs in Goa and Manali for teams, founders, freelancers, and remote professionals." />
+  <title>Reset Retreats | Work Better. Together. Anywhere.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --forest: #153f35;
+      --forest-light: #226757;
+      --sage: #dce9df;
+      --mint: #eff7f0;
+      --sand: #f6efe3;
+      --cream: #fffaf2;
+      --terracotta: #c96f4a;
+      --text: #17211d;
+      --muted: #66736d;
+      --white: #ffffff;
+      --border: rgba(21, 63, 53, 0.12);
+      --shadow: 0 24px 70px rgba(21, 63, 53, 0.12);
+      --radius-lg: 30px;
+      --radius-md: 22px;
+      --radius-sm: 14px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 86px 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(34, 103, 87, 0.09);
+      color: var(--forest-light);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--terracotta);
+      box-shadow: 0 0 0 6px rgba(201, 111, 74, 0.12);
+    }
+
+    .section-title {
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1.04;
+      letter-spacing: -0.055em;
+      color: var(--forest);
+      max-width: 850px;
+    }
+
+    .section-text {
+      color: var(--muted);
+      font-size: 18px;
+      max-width: 720px;
+      margin-top: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border: 0;
+      border-radius: 999px;
+      padding: 15px 22px;
+      font-weight: 800;
+      font-size: 15px;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--forest);
+      color: var(--white);
+      box-shadow: 0 14px 32px rgba(21, 63, 53, 0.22);
+    }
+
+    .btn-primary:hover {
+      background: #0f3028;
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--forest);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-secondary:hover {
+      box-shadow: 0 12px 28px rgba(21, 63, 53, 0.1);
+    }
+
+    .nav {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1120px, calc(100% - 32px));
+      z-index: 50;
+      background: rgba(255, 250, 242, 0.78);
+      border: 1px solid rgba(21, 63, 53, 0.12);
+      border-radius: 999px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 16px 42px rgba(21, 63, 53, 0.08);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px 10px 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+      color: var(--forest);
+      letter-spacing: -0.04em;
+      font-size: 20px;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--forest), var(--forest-light));
+      color: white;
+      font-size: 18px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover {
+      color: var(--forest);
+    }
+
+    .nav-cta {
+      padding: 11px 16px;
+      font-size: 14px;
+    }
+
+    .hero {
+      min-height: 100vh;
+      padding: 132px 0 70px;
+      background:
+        radial-gradient(circle at 12% 16%, rgba(220, 233, 223, 0.92), transparent 34%),
+        radial-gradient(circle at 84% 18%, rgba(246, 239, 227, 0.96), transparent 34%),
+        linear-gradient(135deg, #fffaf2 0%, #eff7f0 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -180px;
+      bottom: -220px;
+      width: 540px;
+      height: 540px;
+      background: rgba(34, 103, 87, 0.08);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.04fr 0.96fr;
+      gap: 48px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: clamp(48px, 8vw, 86px);
+      line-height: 0.96;
+      letter-spacing: -0.075em;
+      color: var(--forest);
+      max-width: 760px;
+    }
+
+    .hero-subtitle {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: clamp(18px, 2vw, 22px);
+      max-width: 650px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 46px;
+      max-width: 640px;
+    }
+
+    .stat {
+      padding: 18px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.66);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 24px;
+      line-height: 1;
+      color: var(--forest);
+      letter-spacing: -0.04em;
+    }
+
+    .stat span {
+      display: block;
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .image-card {
+      overflow: hidden;
+      border-radius: 36px;
+      box-shadow: var(--shadow);
+      border: 10px solid rgba(255, 255, 255, 0.72);
+      background: white;
+    }
+
+    .image-card img {
+      height: 570px;
+      object-fit: cover;
+      filter: saturate(0.95) contrast(0.98);
+    }
+
+    .floating-card {
+      position: absolute;
+      left: -28px;
+      bottom: 42px;
+      width: min(300px, 80%);
+      padding: 20px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 20px 50px rgba(21, 63, 53, 0.18);
+      border: 1px solid rgba(21, 63, 53, 0.11);
+    }
+
+    .floating-card strong {
+      color: var(--forest);
+      font-size: 18px;
+    }
+
+    .floating-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    .problem {
+      background: var(--white);
+    }
+
+    .problem-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .problem-list {
+      display: grid;
+      gap: 16px;
+    }
+
+    .problem-item {
+      display: flex;
+      gap: 16px;
+      padding: 22px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #fffaf2, #eff7f0);
+      border: 1px solid var(--border);
+    }
+
+    .icon {
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      background: var(--forest);
+      color: white;
+      font-size: 20px;
+    }
+
+    .problem-item h3,
+    .feature-card h3,
+    .location-card h3,
+    .package-card h3,
+    .trust-card h3 {
+      color: var(--forest);
+      letter-spacing: -0.04em;
+      line-height: 1.15;
+    }
+
+    .problem-item p,
+    .feature-card p,
+    .location-card p,
+    .package-card p,
+    .trust-card p {
+      color: var(--muted);
+      margin-top: 7px;
+    }
+
+    .solution-box {
+      margin-top: 22px;
+      padding: 28px;
+      border-radius: var(--radius-lg);
+      background: var(--forest);
+      color: white;
+      box-shadow: var(--shadow);
+    }
+
+    .solution-box h3 {
+      font-size: 28px;
+      letter-spacing: -0.05em;
+      line-height: 1.1;
+    }
+
+    .solution-box p {
+      margin-top: 12px;
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    .features {
+      background: var(--mint);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 42px;
+    }
+
+    .feature-card,
+    .trust-card {
+      padding: 24px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid var(--border);
+      box-shadow: 0 16px 34px rgba(21, 63, 53, 0.06);
+      min-height: 190px;
+    }
+
+    .feature-card .icon,
+    .trust-card .icon {
+      margin-bottom: 18px;
+      background: rgba(34, 103, 87, 0.1);
+      color: var(--forest);
+    }
+
+    .locations {
+      background: var(--cream);
+    }
+
+    .location-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 42px;
+    }
+
+    .location-card {
+      overflow: hidden;
+      border-radius: 34px;
+      background: white;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .location-card img {
+      height: 320px;
+      object-fit: cover;
+    }
+
+    .location-content {
+      padding: 28px;
+    }
+
+    .location-content h3 {
+      font-size: 30px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .tag {
+      padding: 9px 12px;
+      border-radius: 999px;
+      background: var(--mint);
+      color: var(--forest);
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .packages {
+      background: var(--white);
+    }
+
+    .package-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 42px;
+    }
+
+    .package-card {
+      position: relative;
+      padding: 30px;
+      border-radius: 30px;
+      background: var(--cream);
+      border: 1px solid var(--border);
+      min-height: 330px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .package-card.recommended {
+      background: linear-gradient(145deg, var(--forest), var(--forest-light));
+      color: white;
+      transform: translateY(-12px);
+      box-shadow: var(--shadow);
+    }
+
+    .package-card.recommended h3,
+    .package-card.recommended p,
+    .package-card.recommended li {
+      color: white;
+    }
+
+    .badge {
+      display: inline-flex;
+      width: fit-content;
+      margin-bottom: 18px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(201, 111, 74, 0.14);
+      color: var(--terracotta);
+      font-size: 12px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .recommended .badge {
+      background: rgba(255, 255, 255, 0.15);
+      color: white;
+    }
+
+    .package-card h3 {
+      font-size: 27px;
+    }
+
+    .package-card ul {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin-top: 24px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .package-card li::before {
+      content: "✓";
+      margin-right: 10px;
+      color: var(--forest-light);
+      font-weight: 900;
+    }
+
+    .recommended li::before {
+      color: white;
+    }
+
+    .audience {
+      background: linear-gradient(135deg, var(--sand), var(--mint));
+    }
+
+    .audience-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 38px;
+    }
+
+    .audience-pill {
+      padding: 18px;
+      text-align: center;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid var(--border);
+      font-weight: 900;
+      color: var(--forest);
+      box-shadow: 0 10px 24px rgba(21, 63, 53, 0.06);
+    }
+
+    .pilot {
+      background: var(--forest);
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pilot::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255,255,255,0.14), transparent 28%),
+        radial-gradient(circle at 82% 70%, rgba(201,111,74,0.22), transparent 30%);
+    }
+
+    .pilot .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .pilot-card {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      align-items: center;
+      padding: 46px;
+      border-radius: 36px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(12px);
+    }
+
+    .pilot h2 {
+      font-size: clamp(38px, 6vw, 68px);
+      line-height: 1;
+      letter-spacing: -0.065em;
+    }
+
+    .pilot p {
+      color: rgba(255, 255, 255, 0.76);
+      margin-top: 18px;
+      font-size: 18px;
+    }
+
+    .pilot-points {
+      display: grid;
+      gap: 14px;
+    }
+
+    .pilot-point {
+      padding: 18px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.1);
+      font-weight: 900;
+    }
+
+    .trust {
+      background: var(--white);
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      margin-top: 42px;
+    }
+
+    .trust-card {
+      min-height: 220px;
+    }
+
+    .final-cta {
+      background:
+        linear-gradient(rgba(21, 63, 53, 0.72), rgba(21, 63, 53, 0.72)),
+        url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1800&q=80") center/cover;
+      color: white;
+      text-align: center;
+    }
+
+    .final-cta h2 {
+      font-size: clamp(38px, 6vw, 72px);
+      line-height: 1;
+      letter-spacing: -0.07em;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .final-cta p {
+      max-width: 680px;
+      margin: 22px auto 0;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 18px;
+    }
+
+    .final-actions {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 34px;
+    }
+
+    .contact {
+      background: var(--mint);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 38px;
+      align-items: start;
+    }
+
+    .contact-info {
+      padding: 34px;
+      border-radius: 32px;
+      background: var(--forest);
+      color: white;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-info h2 {
+      font-size: 38px;
+      line-height: 1.05;
+      letter-spacing: -0.055em;
+    }
+
+    .contact-info p {
+      color: rgba(255, 255, 255, 0.75);
+      margin-top: 14px;
+    }
+
+    .contact-info .tag-list .tag {
+      background: rgba(255, 255, 255, 0.1);
+      color: white;
+    }
+
+    form {
+      padding: 34px;
+      border-radius: 32px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid var(--border);
+      box-shadow: 0 20px 44px rgba(21, 63, 53, 0.08);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .form-group {
+      display: grid;
+      gap: 8px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-weight: 800;
+      color: var(--forest);
+      font-size: 14px;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 15px 16px;
+      border-radius: 14px;
+      border: 1px solid rgba(21, 63, 53, 0.16);
+      background: white;
+      font: inherit;
+      color: var(--text);
+      outline: none;
+      transition: border 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    input:focus,
+    select:focus {
+      border-color: var(--forest-light);
+      box-shadow: 0 0 0 4px rgba(34, 103, 87, 0.1);
+    }
+
+    .form-note {
+      margin-top: 16px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .form-submit {
+      width: 100%;
+      margin-top: 22px;
+    }
+
+    footer {
+      padding: 34px 0;
+      background: #102d27;
+      color: white;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      color: rgba(255, 255, 255, 0.7);
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #25d366;
+      color: white;
+      font-size: 30px;
+      z-index: 60;
+      box-shadow: 0 16px 38px rgba(37, 211, 102, 0.36);
+      transition: transform 0.2s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-3px) scale(1.04);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 980px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero-grid,
+      .problem-grid,
+      .pilot-card,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .image-card img {
+        height: 460px;
+      }
+
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .package-grid,
+      .trust-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .package-card.recommended {
+        transform: none;
+      }
+
+      .audience-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .section {
+        padding: 64px 0;
+      }
+
+      .hero {
+        padding-top: 116px;
+      }
+
+      .hero-actions,
+      .final-actions {
+        flex-direction: column;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .hero-stats,
+      .location-grid,
+      .features-grid,
+      .audience-grid,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .floating-card {
+        position: static;
+        width: 100%;
+        margin-top: 16px;
+      }
+
+      .image-card img,
+      .location-card img {
+        height: 320px;
+      }
+
+      .pilot-card,
+      form,
+      .contact-info {
+        padding: 26px;
+      }
+
+      .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .whatsapp-float {
+        right: 16px;
+        bottom: 16px;
+        width: 56px;
+        height: 56px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Reset Retreats home">
+        <span class="brand-mark">↻</span>
+        <span>Reset Retreats</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#locations">Locations</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="https://wa.me/919999999999?text=Hi%2C%20I%20am%20interested%20in%20the%20Reset%20Retreats%20pilot%20batch.%20Please%20share%20details." target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="eyebrow">Work Better. Together. Anywhere.</div>
+          <h1>Reset Your Team. Reset Your Focus.</h1>
+          <p class="hero-subtitle">Curated workcation retreats in Goa and Manali combining stay, coworking, wellness, and structured team experiences.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Join Pilot Retreat</a>
+            <a class="btn btn-secondary" href="#packages">View Retreat Packages</a>
+          </div>
+          <div class="hero-stats" aria-label="Retreat highlights">
+            <div class="stat">
+              <strong>5-40</strong>
+              <span>People per group</span>
+            </div>
+            <div class="stat">
+              <strong>Goa</strong>
+              <span>Beach work reset</span>
+            </div>
+            <div class="stat">
+              <strong>Manali</strong>
+              <span>Mountain deep work</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="image-card">
+            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1100&q=80" alt="Team working together in a calm nature-inspired retreat setting" />
+          </div>
+          <div class="floating-card">
+            <strong>Built for focus, bonding, and better team energy.</strong>
+            <p>Not a hotel stay. Not a random trip. A structured retreat experience designed around productive work and human connection.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section problem" id="about">
+      <div class="container problem-grid">
+        <div class="reveal">
+          <div class="eyebrow">The modern team problem</div>
+          <h2 class="section-title">Remote work created freedom. It also created fatigue.</h2>
+          <p class="section-text">Teams are connected on tools, but disconnected in energy. Reset Retreats gives teams a structured environment to work, recharge, and rebuild momentum together.</p>
+          <div class="solution-box">
+            <h3>Structured destination-based productivity retreats for teams and professionals.</h3>
+            <p>We combine reliable work infrastructure, calm nature-led locations, wellness routines, and curated social experiences into one focused retreat program.</p>
+          </div>
+        </div>
+
+        <div class="problem-list reveal">
+          <article class="problem-item">
+            <div class="icon">🔥</div>
+            <div>
+              <h3>Remote team burnout</h3>
+              <p>Always-on work cycles reduce energy, motivation, and emotional connection inside teams.</p>
+            </div>
+          </article>
+          <article class="problem-item">
+            <div class="icon">🤝</div>
+            <div>
+              <h3>Weak collaboration</h3>
+              <p>Video calls cannot fully replace trust, shared context, and informal team bonding.</p>
+            </div>
+          </article>
+          <article class="problem-item">
+            <div class="icon">🔁</div>
+            <div>
+              <h3>Routine fatigue</h3>
+              <p>Repeating the same work environment makes teams feel stuck and creatively flat.</p>
+            </div>
+          </article>
+          <article class="problem-item">
+            <div class="icon">⚡</div>
+            <div>
+              <h3>Low creative energy</h3>
+              <p>Teams need a fresh setting to think clearly, plan deeply, and return with renewed momentum.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features" id="included">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">What is included</div>
+          <h2 class="section-title">Everything your team needs to work, reset, and reconnect.</h2>
+          <p class="section-text">Each retreat is designed as a complete workcation experience, not just accommodation in a tourist location.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal"><div class="icon">🏡</div><h3>Stay accommodation</h3><p>Comfortable retreat-style stay setup suited for teams and professionals.</p></article>
+          <article class="feature-card reveal"><div class="icon">💻</div><h3>Coworking workspace setup</h3><p>Dedicated areas for focused work, team calls, planning, and collaboration.</p></article>
+          <article class="feature-card reveal"><div class="icon">📶</div><h3>High-speed reliable internet</h3><p>Work-ready internet infrastructure for calls, uploads, meetings, and execution.</p></article>
+          <article class="feature-card reveal"><div class="icon">🍲</div><h3>Food packages</h3><p>Simple meal packages designed to keep the group focused and comfortable.</p></article>
+          <article class="feature-card reveal"><div class="icon">🧘</div><h3>Yoga sessions</h3><p>Morning and recovery sessions to bring energy, movement, and calm into the day.</p></article>
+          <article class="feature-card reveal"><div class="icon">🌿</div><h3>Meditation sessions</h3><p>Guided mindfulness routines to support focus, clarity, and stress reduction.</p></article>
+          <article class="feature-card reveal"><div class="icon">🎯</div><h3>Team bonding activities</h3><p>Structured activities to improve trust, communication, and group connection.</p></article>
+          <article class="feature-card reveal"><div class="icon">🌙</div><h3>Evening social experiences</h3><p>Curated social moments, community networking, and optional nightlife vibe.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section locations" id="locations">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">Retreat locations</div>
+          <h2 class="section-title">Choose your team’s reset environment.</h2>
+          <p class="section-text">Goa is designed for beach energy, bonding, and social connection. Manali is designed for deep work, focus, and mountain calm.</p>
+        </div>
+
+        <div class="location-grid">
+          <article class="location-card reveal">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80" alt="Goa beach retreat environment" />
+            <div class="location-content">
+              <h3>Goa Workcation Retreat</h3>
+              <p>A beach-side productivity and community experience for teams that want fresh energy, stronger bonding, and a social reset.</p>
+              <div class="tag-list">
+                <span class="tag">Beach work setup</span>
+                <span class="tag">Team bonding evenings</span>
+                <span class="tag">Community networking</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="location-card reveal">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="Mountain retreat environment for focused team work" />
+            <div class="location-content">
+              <h3>Manali Deep Work Retreat</h3>
+              <p>A mountain productivity environment built for focused execution, planning, wellness, and creative thinking.</p>
+              <div class="tag-list">
+                <span class="tag">Mountain productivity</span>
+                <span class="tag">Focus-friendly stay</span>
+                <span class="tag">Wellness structure</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section packages" id="packages">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">Retreat packages</div>
+          <h2 class="section-title">Pilot packages for different work styles.</h2>
+          <p class="section-text">Start with a small reset for yourself, bring your team for a focused workcation, or plan a premium strategy offsite.</p>
+        </div>
+
+        <div class="package-grid">
+          <article class="package-card reveal">
+            <div>
+              <span class="badge">For individuals</span>
+              <h3>Individual Productivity Reset</h3>
+              <p>Best for freelancers and remote professionals.</p>
+              <ul>
+                <li>Focused stay and work setup</li>
+                <li>Community access</li>
+                <li>Wellness and social sessions</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary" href="#contact">Request Details</a>
+          </article>
+
+          <article class="package-card recommended reveal">
+            <div>
+              <span class="badge">Recommended</span>
+              <h3>Team Workcation Reset</h3>
+              <p>Best for company teams and founders.</p>
+              <ul>
+                <li>5 to 40 people per retreat group</li>
+                <li>Team bonding and coworking structure</li>
+                <li>Goa or Manali experience options</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary" href="#contact">Join Pilot Retreat</a>
+          </article>
+
+          <article class="package-card reveal">
+            <div>
+              <span class="badge">For leaders</span>
+              <h3>Premium Strategy Reset Retreat</h3>
+              <p>Best for leadership teams and planning offsites.</p>
+              <ul>
+                <li>Strategy-friendly retreat structure</li>
+                <li>Private team planning environment</li>
+                <li>Curated wellness and evening formats</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary" href="#contact">Request Details</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section audience" id="for">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">Who this is for</div>
+          <h2 class="section-title">Made for modern teams and independent professionals.</h2>
+        </div>
+        <div class="audience-grid">
+          <div class="audience-pill reveal">Startup teams</div>
+          <div class="audience-pill reveal">Agencies</div>
+          <div class="audience-pill reveal">Consulting firms</div>
+          <div class="audience-pill reveal">Remote-first companies</div>
+          <div class="audience-pill reveal">Freelancers</div>
+          <div class="audience-pill reveal">Creators</div>
+          <div class="audience-pill reveal">Founders</div>
+          <div class="audience-pill reveal">Remote team leaders</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pilot" id="pilot">
+      <div class="container">
+        <div class="pilot-card reveal">
+          <div>
+            <div class="eyebrow" style="background: rgba(255,255,255,0.12); color: white;">Pilot program</div>
+            <h2>Pilot retreat batches now open.</h2>
+            <p>We are opening limited pilot batches for early teams and individual professionals who want to experience Reset Retreats before the full public launch.</p>
+          </div>
+          <div class="pilot-points">
+            <div class="pilot-point">Limited seats available</div>
+            <div class="pilot-point">Early participants receive special pricing</div>
+            <div class="pilot-point">Ideal for 3 to 14 day retreat stays</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trust" id="trust">
+      <div class="container">
+        <div class="reveal">
+          <div class="eyebrow">Why teams can trust us</div>
+          <h2 class="section-title">A retreat experience built around work, safety, and community.</h2>
+        </div>
+
+        <div class="trust-grid">
+          <article class="trust-card reveal"><div class="icon">✨</div><h3>Curated retreat experience</h3><p>Every retreat is planned around productivity, wellness, bonding, and destination energy.</p></article>
+          <article class="trust-card reveal"><div class="icon">🛜</div><h3>Reliable work infrastructure</h3><p>Internet, work areas, and call-friendly spaces are treated as core needs.</p></article>
+          <article class="trust-card reveal"><div class="icon">🛡️</div><h3>Safe stay environment</h3><p>Comfortable, team-appropriate retreat settings with practical support.</p></article>
+          <article class="trust-card reveal"><div class="icon">🧠</div><h3>Structured productivity setup</h3><p>Designed to help teams execute, plan, and think clearly while away from routine.</p></article>
+          <article class="trust-card reveal"><div class="icon">🌐</div><h3>Community-focused experience</h3><p>Meaningful social moments and networking without turning the retreat into a party trip.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta">
+      <div class="container reveal">
+        <h2>Bring your team for a Reset Retreat experience this season.</h2>
+        <p>Join the pilot batch and give your team a focused, energising, and memorable workcation experience in Goa or Manali.</p>
+        <div class="final-actions">
+          <a class="btn btn-primary" href="https://wa.me/919999999999?text=Hi%2C%20I%20am%20interested%20in%20the%20Reset%20Retreats%20pilot%20batch.%20Please%20share%20details." target="_blank" rel="noopener">Join via WhatsApp</a>
+          <a class="btn btn-secondary" href="#contact">Request Details</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <div class="eyebrow" style="background: rgba(255,255,255,0.12); color: white;">Contact</div>
+          <h2>Request pilot retreat details.</h2>
+          <p>Share your team size and preferred retreat style. We will help you choose the right batch, location, and structure.</p>
+          <div class="tag-list">
+            <span class="tag">HR managers</span>
+            <span class="tag">Founders</span>
+            <span class="tag">Remote teams</span>
+            <span class="tag">Freelancers</span>
+          </div>
+        </div>
+
+        <form class="reveal" id="leadForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="company">Company Name</label>
+              <input id="company" name="company" type="text" placeholder="Company or personal brand" required />
+            </div>
+            <div class="form-group">
+              <label for="teamSize">Team Size</label>
+              <select id="teamSize" name="teamSize" required>
+                <option value="">Select team size</option>
+                <option>Individual</option>
+                <option>5-10 people</option>
+                <option>11-20 people</option>
+                <option>21-40 people</option>
+                <option>40+ people</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@company.com" required />
+            </div>
+            <div class="form-group full">
+              <label for="phone">Phone Number</label>
+              <input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" required />
+            </div>
+          </div>
+          <button class="btn btn-primary form-submit" type="submit">Submit Contact Form</button>
+          <p class="form-note">Demo form: connect this form to Formspree, Google Sheets, Airtable, Supabase, or your backend before launch.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="brand" style="color: white;">
+        <span class="brand-mark">↻</span>
+        <span>Reset Retreats</span>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About Reset Retreats</a>
+        <a href="#locations">Retreat Locations</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact</a>
+        <a href="https://wa.me/919999999999?text=Hi%2C%20I%20am%20interested%20in%20the%20Reset%20Retreats%20pilot%20batch.%20Please%20share%20details." target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/919999999999?text=Hi%2C%20I%20am%20interested%20in%20the%20Reset%20Retreats%20pilot%20batch.%20Please%20share%20details." target="_blank" rel="noopener" aria-label="Chat with Reset Retreats on WhatsApp">☘</a>
+
+  <script>
+    const revealElements = document.querySelectorAll('.reveal');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealElements.forEach((element) => observer.observe(element));
+
+    const leadForm = document.getElementById('leadForm');
+
+    leadForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      const formData = new FormData(leadForm);
+      const name = formData.get('name');
+      const company = formData.get('company');
+      const teamSize = formData.get('teamSize');
+      const email = formData.get('email');
+      const phone = formData.get('phone');
+
+      const message = `Hi, I am interested in the Reset Retreats pilot batch. Please share details.%0A%0AName: ${encodeURIComponent(name)}%0ACompany: ${encodeURIComponent(company)}%0ATeam Size: ${encodeURIComponent(teamSize)}%0AEmail: ${encodeURIComponent(email)}%0APhone: ${encodeURIComponent(phone)}`;
+
+      window.open(`https://wa.me/919999999999?text=${message}`, '_blank');
+      leadForm.reset();
+    });
+  </script>
+</body>
+</html>
